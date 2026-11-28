@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: "24"
           cache: true
+          run-install: false
       - run: vp install --frozen-lockfile
       - run: npm run release:check
       - run: npm run check
